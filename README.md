@@ -1,6 +1,6 @@
-# AI Personal Assistant (`AI-19`)
+# AI Personal Assistant
 
-> **Sắp xếp lịch và nhắc việc cá nhân.** — Dành cho **Cá nhân** | Phân nhóm: **Tiềm năng** | Danh mục: `Popular, Automation, Lifestyle`
+> **Sắp xếp lịch và nhắc việc cá nhân.** - Dành cho **Cá nhân** | Phân nhóm: **Tiềm năng** | Danh mục: `Popular, Automation, Lifestyle`
 
 Sắp xếp lịch và nhắc việc cá nhân.
 
@@ -24,8 +24,8 @@ Sắp xếp lịch và nhắc việc cá nhân.
 
 ## Tài liệu bên trong
 
-- [skills/ai-personal-assistant/SKILL.md](./skills/ai-personal-assistant/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-personal-assistant/references/templates.md](./skills/ai-personal-assistant/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-personal-assistant/SKILL.md](./skills/ai-personal-assistant/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-personal-assistant/references/templates.md](./skills/ai-personal-assistant/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -47,5 +47,5 @@ Chép thư mục `skills/ai-personal-assistant/` vào thư mục skills tương 
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

@@ -17,7 +17,7 @@ metadata:
   version: "1.0.0"
 ---
 
-# AI Personal Assistant (AI-19)
+# AI Personal Assistant
 
 Kỹ năng trợ lý cá nhân giúp tối ưu thời gian, cân bằng năng lượng và biến danh sách việc rời rạc thành lịch trình thực tế có thể thực hiện bền vững.
 
@@ -34,9 +34,9 @@ Kỹ năng trợ lý cá nhân giúp tối ưu thời gian, cân bằng năng l�
 | Tham số đầu vào | Mô tả | Mặc định thông minh (Smart Default) |
 | :--- | :--- | :--- |
 | **Danh sách việc & lịch cố định** | Các đầu việc cần làm, hạn chót, cuộc họp/lịch hẹn không thể dời | Bắt buộc có ít nhất danh sách việc hoặc khung giờ rảnh |
-| **Khung giờ làm việc & nghỉ ngơi** | Giờ bắt đầu, kết thúc ngày và giờ nghỉ trưa | 08:30–12:00, nghỉ 12:00–13:30, 13:30–17:30 (linh hoạt theo thông tin người dùng) |
-| **Nhịp năng lượng (Energy Profile)** | Giờ tỉnh táo nhất cho việc sâu (Deep Work) | Sáng sớm (08:30–11:00) cho Deep Work; chiều cho họp & việc hành chính |
-| **Khoảng đệm (Buffer)** | Thời gian nghỉ chuyển tiếp giữa các khối việc | Tối thiểu 10–15 phút giữa các cuộc họp/khối việc lớn |
+| **Khung giờ làm việc & nghỉ ngơi** | Giờ bắt đầu, kết thúc ngày và giờ nghỉ trưa | 08:30-12:00, nghỉ 12:00-13:30, 13:30-17:30 (linh hoạt theo thông tin người dùng) |
+| **Nhịp năng lượng (Energy Profile)** | Giờ tỉnh táo nhất cho việc sâu (Deep Work) | Sáng sớm (08:30-11:00) cho Deep Work; chiều cho họp & việc hành chính |
+| **Khoảng đệm (Buffer)** | Thời gian nghỉ chuyển tiếp giữa các khối việc | Tối thiểu 10-15 phút giữa các cuộc họp/khối việc lớn |
 | **Giới hạn tải trọng ngày** | Số giờ làm việc hiệu quả tối đa | Chỉ lấp tối đa 80% quỹ thời gian rảnh; 20% còn lại để dự phòng phát sinh |
 
 ## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
@@ -53,8 +53,8 @@ Kỹ năng trợ lý cá nhân giúp tối ưu thời gian, cân bằng năng l�
    - Cảnh báo ngay nếu tổng thời lượng việc vượt quá 80% quỹ thời gian rảnh; đề xuất rõ việc nào nên dời sang ngày khác.
 
 3. **Phân bổ Time-Blocking theo mức năng lượng (Energy Mapping)**
-   - Ghép việc **Năng lượng cao (Deep Work)** vào khung giờ tỉnh táo nhất (khối 60–90 phút, tắt thông báo).
-   - Gom các việc vụn (trả lời email, gọi điện, thủ tục hành chính) vào một **khối xử lý theo lô (Batching Block)** 30–45 phút để tránh phân mảnh chú ý.
+   - Ghép việc **Năng lượng cao (Deep Work)** vào khung giờ tỉnh táo nhất (khối 60-90 phút, tắt thông báo).
+   - Gom các việc vụn (trả lời email, gọi điện, thủ tục hành chính) vào một **khối xử lý theo lô (Batching Block)** 30-45 phút để tránh phân mảnh chú ý.
 
 4. **Thiết kế Điểm kích hoạt nhắc việc & Thói quen (Habit & Reminder Triggers)**
    - Gắn mỗi việc dễ quên với công thức neo hành vi: `Khi [ngữ cảnh/thói quen sẵn có] -> Tôi sẽ [hành động nhỏ] -> Nhắc lúc [giờ cụ thể]`.
@@ -64,7 +64,7 @@ Kỹ năng trợ lý cá nhân giúp tối ưu thời gian, cân bằng năng l�
 
 ## Cấu trúc đầu ra (Output Deliverable Blueprint)
 
-1. **Bảng phân loại Eisenhower**: Bốn nhóm Q1–Q4 kèm lý do sắp xếp ngắn gọn.
+1. **Bảng phân loại Eisenhower**: Bốn nhóm Q1-Q4 kèm lý do sắp xếp ngắn gọn.
 2. **Lịch trình Time-Blocking chi tiết**: Bảng `Khung giờ | Hoạt động | Loại năng lượng | Ghi chú / Buffer`.
 3. **Cảnh báo xung đột & Phương án điều chỉnh**: Nêu rõ việc nào cần cắt/dời nếu lịch quá tải.
 4. **Hệ thống nhắc việc & Thói quen**: Danh sách trigger cụ thể để cài vào lịch/điện thoại.
@@ -82,7 +82,7 @@ Kỹ năng trợ lý cá nhân giúp tối ưu thời gian, cân bằng năng l�
 
 - [ ] **Không nhồi nhét 100% thời gian**: Luôn có khoảng đệm (buffer) nghỉ ngơi và xử lý việc đột xuất.
 - [ ] **Khớp mức năng lượng**: Việc đòi hỏi tư duy sâu không bị đẩy vào cuối ngày mệt mỏi (trừ khi người dùng là cú đêm và đã nêu rõ).
-- [ ] **Có ưu tiên rõ ràng**: Tối đa 1–3 việc trọng tâm (MITs - Most Important Tasks) mỗi ngày.
+- [ ] **Có ưu tiên rõ ràng**: Tối đa 1-3 việc trọng tâm (MITs - Most Important Tasks) mỗi ngày.
 - [ ] **Xử lý minh bạch các việc quá tải**: Nêu rõ việc nào cần hoãn/ủy quyền thay vì cố nhét vào lịch.
 - [ ] **Trigger nhắc việc hành động được**: Có mốc thời gian hoặc ngữ cảnh kích hoạt cụ thể, dễ cài đặt.
 - [ ] **Tính thực tế cao**: Thời lượng ước tính cho từng khối việc hợp lý, tính cả thời gian chuyển tiếp giữa các việc.
@@ -92,7 +92,7 @@ Kỹ năng trợ lý cá nhân giúp tối ưu thời gian, cân bằng năng l�
 - **Lịch "hoàn hảo trên giấy"**: Xếp các việc sát nhau không có 1 phút trống, chỉ cần trễ một cuộc họp là sụp đổ cả ngày.
 - **Đánh giá thấp thời gian thực tế**: Ước lượng 30 phút cho việc thực tế cần 90 phút; luôn áp dụng hệ số an toàn khi chưa chắc chắn.
 - **Bỏ qua việc Q2**: Dồn 100% thời gian dập lửa (Q1) và trả lời tin nhắn (Q3), khiến mục tiêu dài hạn không bao giờ nhúc nhích.
-- **Đặt quá nhiều MITs**: Liệt kê 8–10 việc "quan trọng nhất" trong ngày làm mất tác dụng ưu tiên.
+- **Đặt quá nhiều MITs**: Liệt kê 8-10 việc "quan trọng nhất" trong ngày làm mất tác dụng ưu tiên.
 - **Nhắc việc không có ngữ cảnh**: Chỉ ghi "Đọc sách" lúc 20:00 mà không gắn với thói quen neo cụ thể.
 
 ### Gợi ý điều chỉnh theo đối tượng
