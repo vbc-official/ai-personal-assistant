@@ -1,6 +1,6 @@
 {
   "name": "ai-personal-assistant",
-  "displayName": "AI Personal Assistant - Sắp xếp lịch và nhắc việc cá nhân",
+  "displayName": "AI Personal Assistant - Organize personal schedules and task reminders | Sắp xếp lịch và nhắc việc cá nhân",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-personal-assistant",
   "homepage": "https://github.com/vbc-official/ai-personal-assistant",
-  "description": "Sắp xếp lịch và nhắc việc cá nhân. Dành cho Cá nhân.",
+  "description": "Organize personal schedules and task reminders. Sắp xếp lịch và nhắc việc cá nhân. Target: Individuals / Cá nhân.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Người dùng cần sắp xếp lịch trình ngày/tuần và nhắc việc cá nhân khi có quá nhiều đầu việc chồng chéo",

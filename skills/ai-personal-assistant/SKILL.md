@@ -19,6 +19,8 @@ metadata:
 
 # AI Personal Assistant
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng trợ lý cá nhân giúp tối ưu thời gian, cân bằng năng lượng và biến danh sách việc rời rạc thành lịch trình thực tế có thể thực hiện bền vững.
 
 ## Khi nào kích hoạt (When to Use)
