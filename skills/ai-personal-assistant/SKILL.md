@@ -1,7 +1,7 @@
 ---
 name: ai-personal-assistant
 description: >-
-  Use when applying AI Personal Assistant: >
+  Use when you need to organize personal schedules and task reminders | Kích hoạt khi cần sắp xếp lịch và nhắc việc cá nhân.
 ---
 
 # AI Personal Assistant

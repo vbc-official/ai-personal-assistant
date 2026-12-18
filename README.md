@@ -56,6 +56,14 @@ Copy `skills/ai-personal-assistant/` into `~/.gemini/config/skills/`, `~/.claude
 - *"Cần ưu tiên hóa công việc theo mức độ khẩn cấp và quan trọng (Ma trận Eisenhower)"*
 - *"Cần lập lịch theo khối thời gian (Time-blocking) phù hợp với nhịp năng lượng sinh học (giờ tập trung cao vs giờ xử lý việc nhẹ)"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Organize personal schedules and task reminders
+- **Target Audience:** Individuals
+- **Operating Manual:** See [skills/ai-personal-assistant/SKILL.md](./skills/ai-personal-assistant/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-personal-assistant to organize personal schedules and task reminders."*
+
 ---
 
 ## License / Giấy phép
