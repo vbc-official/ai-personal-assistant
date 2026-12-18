@@ -1,20 +1,7 @@
 ---
 name: ai-personal-assistant
-description: >
-  Sắp xếp lịch trình cá nhân, phân loại việc theo ma trận Eisenhower, phân bổ khung giờ theo mức năng lượng (time-blocking), dự phòng xung đột lịch và thiết lập nghi thức tổng kết tuần.
-  Use when organizing personal schedules, prioritizing tasks with Eisenhower Matrix, planning time-blocks, resolving calendar conflicts, or building reminder and habit triggers.
-metadata:
-  code: AI-19
-  title: "AI Personal Assistant"
-  group: "Tiềm năng"
-  priority: null
-  target_users: "Cá nhân"
-  score: 5
-  menu_categories:
-    - "Popular"
-    - "Automation"
-    - "Lifestyle"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Personal Assistant: >
 ---
 
 # AI Personal Assistant
